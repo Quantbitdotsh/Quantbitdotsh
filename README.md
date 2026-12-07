@@ -34,11 +34,9 @@ The current desktop suite has **61 passing JVM/Compose tests** and **55 audited 
 
 ### Public GitHub activity
 
-The cards below use public GitHub data, not manually entered numbers.
+This dated snapshot is generated from the official GitHub API, not manually entered numbers. A repository-local workflow refreshes it daily without a third-party statistics service.
 
-![Public GitHub statistics](https://github-readme-stats.vercel.app/api?username=Quantbitdotsh&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github)
-
-![Languages in public repositories](https://github-readme-stats.vercel.app/api/top-langs/?username=Quantbitdotsh&layout=compact&theme=github_dark&hide_border=true)
+![Public GitHub statistics and languages](assets/github-stats.svg)
 
 ---
 
