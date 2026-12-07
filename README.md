@@ -18,19 +18,19 @@ I build **QUANTBIT**, an open-source messenger project focused on peer-to-peer c
 
 | Project | What is public | Validation boundary |
 | --- | --- | --- |
-| [**QUANTBIT Android**](https://github.com/Quantbitdotsh/quantbit-android) | Native Android client with the Prism Lattice interface, inherited Bluetooth LE mesh and relay transports, direct messages, and message anatomy. | Source-preview pilot validated on an emulator. Physical BLE, production signing, and unresolved upstream checks are documented rather than hidden. |
+| [**QUANTBIT Android**](https://github.com/Quantbitdotsh/quantbit-android) | Independent native Android foundation with the owner-supplied brand, `sh.quantbit` application ID, Compose, and Android Bluetooth permissions. | Debug build, lint, installation, and emulator launch are verified. Keystore, private messaging, BLE transport, and the final workspace are still in progress. |
 | [**QUANTBIT Desktop**](https://github.com/Quantbitdotsh/quantbit-desktop) | Native Windows workspace with DPAPI-protected identity, NIP-44/NIP-17 private messaging, offline outbox, recipient receipts, and an unsigned installer. | Two native clients tested over a loopback staging relay. No public-relay deployment, Windows BLE, or persistent conversation history. |
 
-**Download:** [Android pilot releases](https://github.com/Quantbitdotsh/quantbit-android/releases) · [Windows 0.2.0 pilot](https://github.com/Quantbitdotsh/quantbit-desktop/releases/tag/v0.2.0-pilot)
+**Download:** [Legacy Android pilot](https://github.com/Quantbitdotsh/quantbit-android-legacy/releases) · [Windows 0.2.0 pilot](https://github.com/Quantbitdotsh/quantbit-desktop/releases/tag/v0.2.0-pilot)
 
 ### Engineering in practice
 
 - **Native, usable interfaces:** accessible controls, responsive conversation layouts, and complete reduced-motion paths.
 - **Protocol-aware presentation:** relay acceptance is not presented as recipient delivery; unused transport layers are not shown as active.
 - **Verifiable releases:** synthetic test fixtures, runtime licence audits, installer checks, and public validation notes.
-- **Honest provenance:** QUANTBIT is derived from bitchat. Upstream GPL-3.0 licences and modification notices remain part of the Android and desktop projects.
+- **Honest provenance:** independently written work is distinguished from legacy repositories, whose upstream licences and modification notices remain preserved.
 
-The current desktop suite has **61 passing JVM/Compose tests** and **55 audited runtime dependencies**. Android validation is explicitly emulator-scoped; its remaining upstream failures are documented. These are pilot releases, not claims of production readiness or an independent security audit.
+The current desktop suite has **61 passing JVM/Compose tests** and **55 audited runtime dependencies**. Desktop is an unsigned staging pilot; Android is an in-progress foundation. Neither is presented as a production release or an independent security audit.
 
 ### Public GitHub activity
 
