@@ -1,26 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="270" viewBox="0 0 840 270" role="img" aria-labelledby="title description">
 <title id="title">QUANTBIT public GitHub snapshot</title>
-<desc id="description">Public repository and language statistics for Quantbitdotsh, generated from the GitHub API on 2026-12-10.</desc>
+<desc id="description">Public repository and language statistics for Quantbitdotsh, generated from the GitHub API on 2026-12-11.</desc>
 <rect width="840" height="270" rx="6" fill="#0d1117" stroke="#30363d"/>
 <g font-family="monospace">
 <text x="24" y="36" fill="#ffffff" font-size="17" font-weight="600">PUBLIC GITHUB SNAPSHOT</text>
-<text x="24" y="60" fill="#8b949e" font-size="12">Quantbitdotsh · 2026-12-10 UTC · GitHub API</text>
-<text x="24" y="116" fill="#ffffff" font-size="30">4</text>
+<text x="24" y="60" fill="#8b949e" font-size="12">Quantbitdotsh · 2026-12-11 UTC · GitHub API</text>
+<text x="24" y="116" fill="#ffffff" font-size="30">5</text>
 <text x="24" y="138" fill="#8b949e" font-size="10">PUBLIC REPOS</text>
-<text x="222" y="116" fill="#ffffff" font-size="30">33</text>
+<text x="222" y="116" fill="#ffffff" font-size="30">37</text>
 <text x="222" y="138" fill="#8b949e" font-size="10">LINKED COMMITS</text>
-<text x="420" y="116" fill="#ffffff" font-size="30">2</text>
+<text x="420" y="116" fill="#ffffff" font-size="30">1</text>
 <text x="420" y="138" fill="#8b949e" font-size="10">PINNED PROJECTS</text>
 <text x="618" y="116" fill="#ffffff" font-size="30">0</text>
 <text x="618" y="138" fill="#8b949e" font-size="10">STARS</text>
 <text x="24" y="178" fill="#8b949e" font-size="11">LANGUAGES IN PUBLIC REPOSITORIES</text>
-<rect x="24.00" y="192" width="694.94" height="10" fill="#7a5cff"/>
-<text x="24" y="231" fill="#c9d1d9" font-size="12">Kotlin 87.7%</text>
-<rect x="718.94" y="192" width="63.58" height="10" fill="#ff9f1c"/>
-<text x="222" y="231" fill="#c9d1d9" font-size="12">Java 8.0%</text>
-<rect x="782.53" y="192" width="21.15" height="10" fill="#00e5ff"/>
-<text x="420" y="231" fill="#c9d1d9" font-size="12">Python 2.7%</text>
-<rect x="803.68" y="192" width="12.32" height="10" fill="#b6ff3b"/>
-<text x="618" y="231" fill="#c9d1d9" font-size="12">Other 1.6%</text>
+<rect x="24.00" y="192" width="644.04" height="10" fill="#7a5cff"/>
+<text x="24" y="231" fill="#c9d1d9" font-size="12">Kotlin 81.3%</text>
+<rect x="668.04" y="192" width="92.96" height="10" fill="#ff9f1c"/>
+<text x="222" y="231" fill="#c9d1d9" font-size="12">Solidity 11.7%</text>
+<rect x="761.01" y="192" width="23.37" height="10" fill="#00e5ff"/>
+<text x="420" y="231" fill="#c9d1d9" font-size="12">Python 3.0%</text>
+<rect x="784.37" y="192" width="31.63" height="10" fill="#b6ff3b"/>
+<text x="618" y="231" fill="#c9d1d9" font-size="12">Other 4.0%</text>
 <text x="24" y="255" fill="#8b949e" font-size="10">Public data only. Counts are a dated snapshot, not a live activity claim.</text>
 </g></svg>
